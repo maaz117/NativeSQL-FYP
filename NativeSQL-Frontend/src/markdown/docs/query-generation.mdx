@@ -1,0 +1,39 @@
+---
+title: Query Generation
+description: A detailed guide on how to generate queries
+date: 2024-7-4
+---
+
+## Query Generation
+
+NativeSQL simplifies the process of generating SQL queries by converting natural language inputs into accurate SQL statements. This tool is designed to be intuitive, allowing users to focus on their data analysis without getting bogged down by complex SQL syntax.
+
+### How It Works
+
+1. **Input Schema and Question**: Provide the schema of your database and the natural language question you want to convert into an SQL query.
+2. **Processing**: NativeSQL processes the inputs using advanced natural language processing algorithms to understand the context and structure of the question.
+3. **Output Query**: The tool generates the corresponding SQL query that accurately represents the input question.
+
+### Example
+
+Imagine you have a database with the following tables and columns:
+
+- **stadium**: Stadium_ID, Location, Name, Capacity
+- **singer**: Singer_ID, Name, Country, Song_Name
+- **concert**: concert_ID, concert_Name, Theme, Stadium_ID, Year
+
+If you want to find out "How many singers do we have?", you would input this question along with the schema into NativeSQL. The tool will generate the corresponding SQL query:
+
+```sql
+SELECT COUNT(*) FROM singer;
+```
+
+### Benefits
+
+- **Efficiency**: Save time by avoiding manual query writing.
+- **Accuracy**: Generate precise SQL queries with minimal effort.
+- **User-Friendly**: Designed for both technical and non-technical users.
+
+NativeSQL empowers you to interact with your database effortlessly, making data querying accessible and straightforward.
+
+

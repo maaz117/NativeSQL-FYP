@@ -1,0 +1,1 @@
+export const NativeSQLDescription = 'Ideal for non-developers and data analysts, NativeSQL translates Roman Urdu into SQL queries effortlessly. This tool simplifies database interaction, allowing you to retrieve data with ease.'
